@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Pin</title>
+</head>
+<body>
+    <h1>Create your pin number...</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <fieldset>
+            <legend>Pin</legend>
+            <label for="accountNo">Account No</label>
+            <input type="text" name="accountNo" id="accountNo" placeholder="enter account number"><br><br>
+            <label for="pin">Pin</label>
+            <input type="text" name="pin" id="pin" placeholder="enter pin"><br><br>
+            <button type="submit">Create pin</button>
+        </fieldset>
+    </form><br><br>
+    <p>{{message}}</p>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Withdrawal page</title>
+</head>
+<body>
+    <h1>Withdrawal</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label for="amount">Amount</label>
+        <input type="number" name="amount" id="amount" placeholder="enter amount" required>
+        <br><br>
+        <button type="submit">ok</button>
+    </form>
+    <br><br>
+    <fieldset>
+        <legend>Avl Balance</legend>
+        <b>{{message}}</b>
+    </fieldset><br><br>
+    <a href="{% url 'dashboard' accountNo=accountNo %}"><button>Back</button></a>
+</body>
+</html>

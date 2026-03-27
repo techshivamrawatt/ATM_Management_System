@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+    <a href="{% url 'withdrawal' accountNo=accountNo %}"><button>1. Withdrawal</button></a><br><br>
+    <a href="{% url 'deposite' accountNo=accountNo %}"><button>2. Deposite Money</button></a><br><br>
+    <a href="{% url 'balance' accountNo=accountNo %}"><button>3. Check Balance</button></a><br><br>
+    <a href="{% url 'login' %}"><button>Cancel</button></a>
+</body>
+</html>
